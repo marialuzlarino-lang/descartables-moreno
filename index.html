@@ -384,27 +384,59 @@
 
       <!-- Entregas -->
       <section id="entregas" class="b2b-section">
+        <style>
+          #entregas .envios { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+          #entregas .envios li { background: #fff; border: 1px solid #dde6ec; border-radius: 14px; padding: 24px; margin: 0; }
+          #entregas .envios h3 { font-size: 1.2rem; font-weight: 700; margin: 0 0 6px; color: #142850; }
+          #entregas .envios__lugares { color: #4e5b66; margin: 0 0 14px; }
+          #entregas .envios__costo { margin: 0; padding-top: 14px; border-top: 1px solid #dde6ec; color: #142850; }
+          #entregas .envios__costo strong { display: block; }
+          #entregas .envios__fijo { background: #142850; color: #fff; border-radius: 14px; padding: 24px; margin: 0 0 24px; }
+          #entregas .envios__fijo h3 { font-size: 1.2rem; font-weight: 700; margin: 0 0 6px; color: #fff; }
+          #entregas .envios__fijo p { margin: 0; color: #fff; }
+          #entregas .envios__pie { text-align: center; margin: 0 0 28px; }
+          #entregas .envios__pie p { text-align: center; margin: 0 0 16px; color: #4e5b66; }
+        </style>
         <div class="container">
-          <h2>Zona de entrega</h2>
-          <div class="row align-items-center">
-            <div class="col-12 col-lg-5 mb-4">
-              <ul class="b2b-list">
-                <li><i class="fas fa-location-dot" aria-hidden="true"></i> Base en Lanús Oeste, zona sur.</li>
-                <li><i class="fas fa-truck" aria-hidden="true"></i> Entregamos con logística propia en CABA y todo el GBA.</li>
-                <li><i class="fas fa-calendar-days" aria-hidden="true"></i> Coordinamos día y horario fijos con cada institución.</li>
-                <li><i class="fas fa-map" aria-hidden="true"></i> Envíos al interior del país: consultar.</li>
-              </ul>
-            </div>
-            <div class="col-12 col-lg-7">
-              <iframe
-                class="b2b-map"
-                title="Ubicación de Descartables Moreno en Lanús"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7801.577503238181!2d-58.398940228114725!3d-34.70116235910216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccce1ef7b835f%3A0x80ac0c0adba84f71!2sJose%20Maria%20Moreno%20500%2C%20B1824%20Lan%C3%BAs%20Oeste%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1606963857503!5m2!1ses!2sar"
-                loading="lazy"
-                allowfullscreen=""
-              ></iframe>
-            </div>
+          <h2>Zonas de entrega y envíos</h2>
+          <p class="b2b-lead">
+            Salimos de Lanús, zona sur, con logística propia. El costo del envío depende
+            de la zona y del monto del pedido. En pedidos grandes, es gratis en todo el AMBA.
+          </p>
+          <ul class="envios">
+            <li>
+              <h3>Zona sur cercana</h3>
+              <p class="envios__lugares">Lanús, Avellaneda, Lomas de Zamora, Banfield, Temperley y Quilmes.</p>
+              <p class="envios__costo"><strong>Envío gratis desde un monto bajo</strong> Consultanos el mínimo para tu localidad.</p>
+            </li>
+            <li>
+              <h3>CABA y resto de zona sur</h3>
+              <p class="envios__lugares">Capital Federal, Almirante Brown, Esteban Echeverría, Ezeiza, Berazategui y Florencio Varela.</p>
+              <p class="envios__costo"><strong>Envío gratis en pedidos grandes</strong> En pedidos menores, un costo fijo que te informamos antes.</p>
+            </li>
+            <li>
+              <h3>Zona norte y zona oeste</h3>
+              <p class="envios__lugares">El resto del Gran Buenos Aires.</p>
+              <p class="envios__costo"><strong>Envío gratis en pedidos grandes</strong> En pedidos menores, lo cotizamos antes de que confirmes.</p>
+            </li>
+          </ul>
+          <div class="envios__fijo">
+            <h3>¿Comprás todos los meses? Lo dejamos programado</h3>
+            <p>Acordamos los productos y el día de entrega. Si podemos sumarlo a un recorrido que ya hacemos, el envío puede salirte gratis.</p>
           </div>
+          <div class="envios__pie">
+            <p>¿No sabés qué zona te corresponde? Decinos tu localidad y te lo confirmamos. Al interior del país, cotizamos cada envío.</p>
+            <a
+              href="https://wa.me/5491154894792?text=Hola,%20vengo%20de%20la%20web%20de%20Descartables%20Moreno.%20Quiero%20consultar%20el%20env%C3%ADo%20a%20mi%20localidad:%20"
+              class="btn-b2b btn-b2b--primary" target="_blank" rel="noopener" data-origen="envios"
+            >Consultar envío por WhatsApp</a>
+          </div>
+          <iframe
+            class="b2b-map"
+            title="Ubicación de Descartables Moreno en Lanús"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7801.577503238181!2d-58.398940228114725!3d-34.70116235910216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccce1ef7b835f%3A0x80ac0c0adba84f71!2sJose%20Maria%20Moreno%20500%2C%20B1824%20Lan%C3%BAs%20Oeste%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1606963857503!5m2!1ses!2sar"
+            loading="lazy" allowfullscreen=""
+          ></iframe>
         </div>
       </section>
 
@@ -469,8 +501,8 @@
               </li>
             </ul>
             <p class="footer__particulares">
-              ¿Comprás para tu casa?
-              <a href="https://wa.me/5491154894792?text=Hola,%20vengo%20de%20la%20web%20de%20Descartables%20Moreno.%20Quiero%20hacer%20una%20compra%20particular." target="_blank" rel="noopener" data-origen="particulares">Escribinos por WhatsApp</a>
+              ¿Comprás para un familiar?
+              <a href="familias/">Entrá acá</a>
             </p>
           </div>
         </div>
